@@ -36,6 +36,7 @@ class PomParser:
         return self.findTextByXpath("./modelVersion")
 
     def getGroupId(self):
+        """TODO: Implement this function"""
         return self.findTextByXpath("./groupId")
 
     def getArtifactId(self):
