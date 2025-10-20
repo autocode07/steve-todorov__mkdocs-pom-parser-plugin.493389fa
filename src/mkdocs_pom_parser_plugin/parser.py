@@ -42,7 +42,9 @@ class PomParser:
         return self.findTextByXpath("./artifactId")
 
     def getPackaging(self):
-        return self.findTextByXpath("./packaging")
+        """TODO: Implement this function"""
+        packaging = self.findTextByXpath(".//mvn:packaging")
+        return packaging if packaging else "jar"
 
     def getVersion(self):
         return self.findTextByXpath("./version")
