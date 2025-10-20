@@ -44,9 +44,6 @@ class PomParser:
     def getPackaging(self):
         return self.findTextByXpath("./packaging")
 
-    def getVersion(self):
-        return self.findTextByXpath("./version")
-
     def getName(self):
         return self.findTextByXpath("./name")
 
