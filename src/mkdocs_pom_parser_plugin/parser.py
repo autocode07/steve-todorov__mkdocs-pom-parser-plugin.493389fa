@@ -47,6 +47,13 @@ class PomParser:
     def getVersion(self):
         return self.findTextByXpath("./version")
 
+    def findTextByXpath(self, xpath: str):
+        """TODO: Implement this function"""
+        element = self.findByXpath(xpath)
+        if element is not None:
+            return element.text
+        return None
+
     def getName(self):
         return self.findTextByXpath("./name")
 
