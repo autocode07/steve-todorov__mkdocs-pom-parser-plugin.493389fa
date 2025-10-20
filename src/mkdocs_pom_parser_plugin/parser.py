@@ -53,8 +53,10 @@ class PomParser:
     def getDescription(self):
         return self.findTextByXpath("./description")
 
-    def getUrl(self):
-        return self.findTextByXpath("./url")
+    def findTextByXpath(self, xpath: str):
+        """TODO: Implement this function"""
+        element = self.findByXpath(xpath)
+        return element.text if element is not None else None
 
     def findTextByXpath(self, xpath: str):
         element = self.findByXpath(xpath)
