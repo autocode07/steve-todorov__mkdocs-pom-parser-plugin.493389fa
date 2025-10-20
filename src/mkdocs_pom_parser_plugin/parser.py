@@ -65,7 +65,5 @@ class PomParser:
         # Add support for older Python versions - necessary for Netlify since it does not support >= 3.8 at the time of
         # writing this.
         defaultNamespace = "./{" + namespaces.get('') + "}"
-        if self.oldPython and xpath.startswith(defaultNamespace) is False and xpath.startswith("./mvn:") is False:
-            xpath = re.sub(r"^\./(.+)$", r'./mvn:\1', xpath)
 
         return self.tree.find(xpath, namespaces)
